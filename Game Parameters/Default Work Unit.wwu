@@ -1,22 +1,138 @@
 <?xml version="1.0" encoding="utf-8"?>
-<WwiseDocument Type="WorkUnit" ID="{1450A349-1EA4-452A-9A1C-35A58BFAC8BE}" SchemaVersion="103">
+<WwiseDocument Type="WorkUnit" ID="{DDB66BC5-33F8-4B92-948D-49C9A01BBD89}" SchemaVersion="119">
 	<GameParameters>
-		<WorkUnit Name="Default Work Unit" ID="{1450A349-1EA4-452A-9A1C-35A58BFAC8BE}" PersistMode="Standalone">
+		<WorkUnit Name="Default Work Unit" ID="{DDB66BC5-33F8-4B92-948D-49C9A01BBD89}" PersistMode="Standalone">
 			<ChildrenList>
-				<Folder Name="Global" ID="{6A6F7B2A-F423-49F9-B137-572F2F10A7CA}" ShortID="1031542569">
+				<GameParameter Name="Alarm_Distance" ID="{3A762003-907C-43A0-BFF1-5100E0BEBAE6}"/>
+				<GameParameter Name="AMB_Wind_Intensity" ID="{E699D907-E013-4EDB-BDBC-0B67ED7D63FC}"/>
+				<GameParameter Name="BagSecured_Percentage" ID="{005D21A9-6752-4C20-B136-E37E13020FF6}"/>
+				<GameParameter Name="FS_TEST" ID="{11C0D6A7-5E1B-4AE2-A412-FF37B7CC11B3}"/>
+				<GameParameter Name="Menu_Cam_Swap" ID="{73C2B836-CACE-4A8C-95C3-06E7A807B6AB}"/>
+				<GameParameter Name="SC_Progression" ID="{0D5B93EE-AFD2-4174-ABC4-ECE4802B909D}"/>
+				<GameParameter Name="Speed_Pitch" ID="{A65BF6A8-8301-4036-B82A-BDC3A5577D49}"/>
+				<GameParameter Name="Thunder_Equlized" ID="{E22D86EA-6D4B-4BB9-9B46-198A6A4322D8}"/>
+				<GameParameter Name="VehicleDoppler" ID="{0016CE2F-15E4-4086-8DC7-19EC62D65877}"/>
+				<GameParameter Name="WaterSpeed" ID="{2A3FC0CD-3D9C-41B9-92FD-8EB4F1F84A6C}"/>
+				<Folder Name="Camera" ID="{8F5E86AF-AF96-460C-A677-6C4A67F182CD}" ShortID="893267815">
 					<ChildrenList>
-						<GameParameter Name="global_obstruction" ID="{F6B66767-433F-4A84-A832-F31BD70817C1}">
-							<PropertyList>
-								<Property Name="BindToBuiltInParam" Type="int16" Value="5"/>
-								<Property Name="InitialValue" Type="Real64" Value="80"/>
-								<Property Name="RTPCRamping" Type="int16" Value="2"/>
-							</PropertyList>
-						</GameParameter>
+						<GameParameter Name="Cam_Is_Controlled" ID="{83A7FC81-F91D-42BD-86E2-DC66162D4956}"/>
+						<GameParameter Name="Cam_Move_Velocity" ID="{9669A57D-DCB2-4561-933D-1DA177EE0009}"/>
+						<GameParameter Name="Motion_Camera" ID="{098FCA00-DECE-4EB1-91B6-DA39D45A2ECE}"/>
 					</ChildrenList>
 				</Folder>
-				<Folder Name="Ducking" ID="{7E75CE7B-8ADB-4E32-B418-D0B7732FD174}" ShortID="451110457">
+				<Folder Name="Crowds" ID="{E4493A35-97CE-4F04-915E-8858518028ED}" ShortID="1012262980">
 					<ChildrenList>
-						<GameParameter Name="ducking_music" ID="{33ED79C7-45E5-4EB3-A6A1-3A6A36BD8038}"/>
+						<GameParameter Name="Crowd_Stealth_Intensity" ID="{A76CFB52-F7E5-4C79-9447-37C7FCC51055}"/>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Cutting_Tool" ID="{0622E2C4-F868-4711-9529-359FC663C8DE}" ShortID="516503153">
+					<ChildrenList>
+						<GameParameter Name="cutting_tool_flame" ID="{C0A8F9CB-DE7B-4968-8BC3-E3E0DFB39975}"/>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="drill" ID="{BB366CF4-23DD-4108-ACEE-2130E53D69DA}" ShortID="865804625">
+					<ChildrenList>
+						<GameParameter Name="drill_rpm" ID="{28A9D54E-3041-4CEB-BC33-FAEC0F59032D}"/>
+						<GameParameter Name="drill_temp" ID="{02FC8642-2D82-4069-B567-58EA3FE3BB9B}"/>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="ducking" ID="{975EF295-5238-48ED-A465-E7892A40B40A}" ShortID="816465940">
+					<ChildrenList>
+						<GameParameter Name="ducking_3p_shotgun" ID="{299096EF-D68A-4152-99EF-C148084FFF9F}"/>
+						<GameParameter Name="ducking_damage" ID="{CBCA7ACE-2C69-4BEC-B8CB-F29B33CA9E2A}"/>
+						<GameParameter Name="ducking_explosions" ID="{4AB053D5-D4DE-4C58-8F9F-0D89224DA418}"/>
+						<GameParameter Name="ducking_music" ID="{F95024AE-A57C-463D-BB48-5913235BB9B6}"/>
+						<GameParameter Name="ducking_nightclub" ID="{A9C6AA59-3E16-4C4D-BA05-D43E38E1F039}"/>
+						<GameParameter Name="ducking_vo_narrator" ID="{C463414F-18E8-4A64-B30E-74B338928C45}"/>
+						<GameParameter Name="ducking_weapons" ID="{841ED136-F8CA-444E-B800-AD83721764EF}"/>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Dye_Packs" ID="{5BB1996E-DED2-4C04-9324-A7AF878F6BCA}" ShortID="472891796">
+					<ChildrenList>
+						<GameParameter Name="DyePK_Beep_Rate" ID="{F01CF1BA-4441-4D84-ACD6-A881CA004C0D}"/>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Environment" ID="{4940B327-780C-4BB3-94A5-8F4AE5567ED8}" ShortID="144103759">
+					<ChildrenList>
+						<GameParameter Name="ENV_Traffic_Blend" ID="{A5836CC2-3CEA-41F6-88C7-58F926BCE2E7}"/>
+						<GameParameter Name="ENV_Wind" ID="{64DC3740-004C-475E-909C-D225529719A6}"/>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Feedback" ID="{494A0782-71AF-48B7-B830-588CB8F8923F}" ShortID="760035145">
+					<ChildrenList>
+						<GameParameter Name="camera_suspicion_level_pitch" ID="{8B57B264-8D93-4E5A-A641-0B3EBA55EB9E}"/>
+						<GameParameter Name="camera_suspicion_level" ID="{ECD8B725-3F9C-45A6-91F8-6CAB20EB38D5}"/>
+						<GameParameter Name="downed_state_progression" ID="{58115678-7F2B-4E78-B362-96808310A8C1}"/>
+						<GameParameter Name="feedback_concussion" ID="{8719B4ED-6A14-4B37-B517-62F258D709DA}"/>
+						<GameParameter Name="feedback_damage" ID="{E01E57C7-ACD2-460B-A327-F1673BD51EE2}"/>
+						<GameParameter Name="Feedback_Flashed" ID="{8B40AF85-33B8-4020-97B5-FB857D81035E}"/>
+						<GameParameter Name="Feedback_Level_Edge" ID="{D4FC1221-1A73-4F70-9343-1D61FA51CCE6}"/>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Global" ID="{505488D5-AF37-4DAF-9CFC-A398B23FF608}" ShortID="772763698">
+					<ChildrenList>
+						<GameParameter Name="global_hitmarker_volume" ID="{66736EF6-0417-461F-B9FB-FF76E8186972}"/>
+						<GameParameter Name="global_master_volume" ID="{61ACB9FF-F7BD-4047-A003-C63D0A087101}"/>
+						<GameParameter Name="global_music_volume" ID="{F99664F1-5F4A-4AE1-AB52-415E5F6C0A65}"/>
+						<GameParameter Name="global_narrator_volume" ID="{3C4B9F17-B451-4400-AA23-445A2D62A052}"/>
+						<GameParameter Name="global_obstruction" ID="{1F1AD9B9-DB28-44C6-B8E7-B5C81395858D}"/>
+						<GameParameter Name="global_sfx_volume" ID="{ABDE5DAB-5650-45D1-A0D5-5C4EDD71CC50}"/>
+						<GameParameter Name="global_vo_volume" ID="{06B9C28A-9DCD-43B8-8FA6-E06ED8898C6C}"/>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Hitmarker" ID="{8AFB6D5C-26BC-419C-B8AE-514983DF5C66}" ShortID="696773143">
+					<ChildrenList>
+						<GameParameter Name="HM_Sidechain" ID="{BE274311-2DB1-45DB-B5A4-3165BAC9B6C6}"/>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="NC_Music" ID="{97777D13-F777-4D1B-9B48-1ECB9A61BB89}" ShortID="979783311">
+					<ChildrenList>
+						<GameParameter Name="NC_Music_Distance_1" ID="{7A063A9A-D731-4061-B5D0-F517864E4D29}"/>
+						<GameParameter Name="NC_Music_Distance_2" ID="{3FEC64BD-191E-4DD8-B7C5-5C5E85B9729C}"/>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Physics" ID="{8FA9C01E-BEB9-4AD4-81B6-8F33BB884CC9}" ShortID="682250591">
+					<ChildrenList>
+						<GameParameter Name="grenade_velocity" ID="{772EE3A3-B4B9-4791-80A0-05E81AF858BC}"/>
+						<GameParameter Name="impact_force" ID="{EBA904CB-93E6-43AB-B634-D22851ECA73C}"/>
+						<GameParameter Name="Phys_Speed" ID="{0443FF8B-45CA-456B-831F-782395A42763}"/>
+						<GameParameter Name="throwable_impact_velocity" ID="{90B9CFA4-3B74-4E9F-B679-150DAAD2A30A}"/>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Spatialization" ID="{51ABDDBC-1CEE-4B56-9FA9-D08DC9BF648A}" ShortID="579890168">
+					<ChildrenList>
+						<GameParameter Name="impacts_3D_2D" ID="{40F390C4-8278-4FB2-93F1-82688BEE5F9A}"/>
+						<GameParameter Name="sound_src_loc" ID="{56D5BB11-42F4-4DB5-88E4-ADD154B9593B}"/>
+						<GameParameter Name="Tool_3D_2D" ID="{C9FED80C-776B-446F-8E02-31E65BC18D28}"/>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Thermite_Intensity" ID="{6B1973B2-96BC-41A7-9D3E-29ADDC1D4506}" ShortID="827727437">
+					<ChildrenList>
+						<GameParameter Name="Thermite_Intensity" ID="{16FB0989-4F31-4CB8-A20A-C95528A922BD}"/>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Vehicles" ID="{C52C6698-4801-424D-B9F9-C2C7FE52EF64}" ShortID="985412710">
+					<ChildrenList>
+						<GameParameter Name="Engine_RPM" ID="{F5C49F87-1DDF-4B3D-BF13-58275CCA8FA5}"/>
+						<GameParameter Name="Helicopter_Distance" ID="{B480F615-DD63-4ED6-9536-BC88DED6D183}"/>
+						<GameParameter Name="Helicopter_RPM" ID="{BA53F1D0-1E7C-4F7A-82EB-33392DABCE60}"/>
+						<GameParameter Name="Tires_Velocity" ID="{EC559149-8A89-4575-8B4E-1982A89FA510}"/>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="VO" ID="{EB5DE65D-99C3-411D-A9CE-D6A48B3EE079}" ShortID="660324333">
+					<ChildrenList>
+						<GameParameter Name="swat_filter" ID="{8BC0BD67-BDED-4FE6-B8BB-0941FFD21AE0}"/>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Weapons" ID="{9A23CBA7-B6BF-44BD-B6C9-2CE85338F797}" ShortID="189842219">
+					<ChildrenList>
+						<GameParameter Name="Flash_Beep_Interval" ID="{FA1E8EFD-89C6-400E-AD97-CFC399F1ADBF}"/>
+						<GameParameter Name="wp_ads" ID="{D420DDD3-B017-4A49-A41E-DDE4F027B337}"/>
+						<GameParameter Name="wp_ammoleft" ID="{EF793346-B933-4D18-981C-225F06048FC5}"/>
+						<GameParameter Name="wp_buildup" ID="{8471EDCD-0CCA-4F59-8A82-188DE0C9ABA0}"/>
+						<GameParameter Name="wp_islooping" ID="{B541E74D-BE0C-44AB-B48F-AFCB835E3FC7}"/>
+						<GameParameter Name="wp_proximity" ID="{DA12FDA9-501D-4775-88EC-0DA386360CDF}"/>
+						<GameParameter Name="wp_reflection_distance" ID="{1BAA9AD2-C7D3-41A6-BE49-26EBD85FCE03}"/>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>

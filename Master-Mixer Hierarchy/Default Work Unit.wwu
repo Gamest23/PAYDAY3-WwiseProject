@@ -1,93 +1,162 @@
 <?xml version="1.0" encoding="utf-8"?>
-<WwiseDocument Type="WorkUnit" ID="{19EB03C1-77ED-4DB4-B970-02597C27AED1}" SchemaVersion="103">
+<WwiseDocument Type="WorkUnit" ID="{0736935D-ED50-4D05-9011-3D642F009C67}" SchemaVersion="119">
 	<Busses>
-		<WorkUnit Name="Default Work Unit" ID="{19EB03C1-77ED-4DB4-B970-02597C27AED1}" PersistMode="Standalone">
+		<WorkUnit Name="Default Work Unit" ID="{0736935D-ED50-4D05-9011-3D642F009C67}" PersistMode="Standalone">
 			<ChildrenList>
 				<Bus Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}">
 					<ReferenceList>
-						<Reference Name="AudioDevice">
-							<ObjectRef Name="System" ID="{1B27529D-4613-47D2-836F-90FB5FA42828}" WorkUnitID="{644CA516-3284-4F88-B73C-A092B04A48C4}"/>
+						<Reference Name="AudioDevice" PluginName="System" CompanyID="0" PluginID="174" PluginType="7">
+							<ObjectRef Name="System" ID="{CB434559-2087-4951-BAD9-2B2668357111}" WorkUnitID="{B9C7CD0F-FBE7-4316-AC20-5D1E6D60F1FD}"/>
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
-						<Folder Name="Main" ID="{73C5C58A-A54C-425F-8FAB-B9EC65399AA1}" ShortID="984777932">
+						<Bus Name="Main" ID="{ACC1D570-C57C-45EF-8F7E-63918AC067C3}">
 							<ChildrenList>
-								<Folder Name="SFX" ID="{16D60552-66BA-4F70-9C8F-F91A555FF1B4}" ShortID="725851826">
+								<Bus Name="Music" ID="{51583E2B-FFDF-452F-AE12-D5FA6745DC73}"/>
+								<Bus Name="VO" ID="{1E1BCB6C-DAF1-4315-8385-F5A0CA3AAC0C}">
 									<ChildrenList>
-										<Folder Name="Environment" ID="{4E511A29-1072-4282-8068-0CA0EFA30411}" ShortID="232603452">
+										<Bus Name="VO_Narrator" ID="{F896A991-E7CA-4D41-93A7-90089D14CC67}">
 											<ChildrenList>
-												<Bus Name="Emitters" ID="{D3848031-0D2F-43D4-87A8-F6EEA2AF037F}">
-													<ObjectLists/>
-												</Bus>
-												<Bus Name="Alarms" ID="{3C9673CF-FAB8-48B1-83D0-F39F64F2527E}">
-													<ObjectLists/>
-												</Bus>
+												<Bus Name="Narrator_Level" ID="{14AF6A8E-201D-4F19-9D27-FD5522879337}"/>
+												<Bus Name="Narrator_Systen" ID="{CF2497EA-F576-4394-B0A7-3B4DF6AAE1DD}"/>
 											</ChildrenList>
-										</Folder>
-										<Folder Name="Characters" ID="{4CA28423-CD45-4920-AEFB-81C095DDD5E8}" ShortID="52538040">
+										</Bus>
+										<Bus Name="VO_NPC" ID="{9F985319-38FC-4024-BB49-9BA5FA47982C}">
 											<ChildrenList>
-												<Folder Name="Char_NPC" ID="{C7691BF9-CBEE-429D-BD7E-01EF2DA754E1}" ShortID="540519358">
+												<Bus Name="NPC_Level" ID="{AAB0A686-CABB-453F-B252-8175F9738515}"/>
+												<Bus Name="NPC_System" ID="{1DE044E0-FDE1-44CC-802B-A6A0926D9B33}"/>
+											</ChildrenList>
+										</Bus>
+										<Bus Name="VO_Player" ID="{2552FA5F-0B48-4F62-A3FF-F88DD15985B5}">
+											<ChildrenList>
+												<Bus Name="Player_System" ID="{E8589B04-9F2F-44D9-8ABC-5CBC0E3F4236}"/>
+												<Bus Name="Player_Level" ID="{47F06011-6809-4199-A7B3-EF431E832394}"/>
+											</ChildrenList>
+										</Bus>
+										<Bus Name="VO_MISC" ID="{84D111EA-8E44-41CA-92EA-EC9C5B6CB9CB}">
+											<ChildrenList>
+												<Bus Name="Misc_Menu" ID="{CE8B8302-5AF5-47E4-A5A5-7821C8E8ABAC}"/>
+												<Bus Name="Misc_Preplan" ID="{76053448-A8BA-482E-8D29-3F0E6FD17B07}"/>
+											</ChildrenList>
+										</Bus>
+										<Bus Name="VO_Outdoor_Delay" ID="{AC85AAAF-648E-49CB-9930-37543A202FC8}"/>
+									</ChildrenList>
+								</Bus>
+								<Bus Name="HUD" ID="{1130E3E3-1254-458C-B64B-22C69EE87B23}">
+									<ChildrenList>
+										<Bus Name="Hitmarkers" ID="{6632E8DB-BFA2-4C39-B7BA-F07D5281F218}"/>
+										<Bus Name="Player_Damage" ID="{8B48D5E8-C382-4BED-ABC9-45D5546AABE3}"/>
+										<Bus Name="Stinger_Feedback" ID="{A5D4CD6C-6C34-4BEA-8CBD-C260D747CB16}"/>
+										<Bus Name="Buffs" ID="{BD219745-99EF-4242-9B0A-50B6E630190A}"/>
+										<Bus Name="Detection" ID="{390F1739-B185-4366-999F-E1FC01237A25}"/>
+										<Bus Name="Overskills" ID="{9402BD9C-88EC-4C71-8FB1-5898D4021CA2}"/>
+										<Bus Name="Pickups" ID="{59387EC5-67EC-49E6-BE89-66FAB58EC4E9}"/>
+									</ChildrenList>
+								</Bus>
+								<Bus Name="SFX" ID="{D63D90D8-59C4-412D-8E06-69AB2317CD35}">
+									<ChildrenList>
+										<Bus Name="Acoustics" ID="{777C2DC2-95D4-486C-AF2D-0B611843372E}">
+											<ChildrenList>
+												<Bus Name="Echoes" ID="{BC9D5BCD-81E6-4CA2-953C-CF2CBA4F2BE4}"/>
+												<Bus Name="IndoorLarge" ID="{8933784F-C648-4EBE-9E2C-8E466520F0D8}"/>
+												<Bus Name="IndoorMedium" ID="{D9F3CBD3-7FA4-41BD-8B7E-F69752B316FE}"/>
+												<Bus Name="IndoorSmall" ID="{E9862689-0C36-48C4-8F8D-392633E20004}"/>
+												<Bus Name="IndoorSmall_Office" ID="{95E42503-1423-49D8-8DC0-0369CA081507}"/>
+												<Bus Name="Indoor_Bathroom" ID="{BF4F9097-5C32-4460-8B2F-EA9AAE5108BB}"/>
+												<Bus Name="Indoor_Corridor" ID="{3F58F1AE-E4FD-48C5-9615-9B0889405D34}"/>
+												<Bus Name="Indoor_Corridor_Large" ID="{50DAA270-DB72-458A-B768-14C292F28908}"/>
+												<Bus Name="Indoor_Elevator" ID="{DD0EC754-0B78-458F-A24A-01FBA66FBD1D}"/>
+												<Bus Name="Indoor_Garage" ID="{38707FE2-83FA-4BEA-90E3-B0DFC1020E1F}"/>
+												<Bus Name="Indoor_Hall" ID="{B04C3A6B-D427-4334-8713-0A4423974265}"/>
+												<Bus Name="Indoor_OpenOffice" ID="{1CE9EE29-EF48-4B44-A0C1-89F7468E7469}"/>
+												<Bus Name="Indoor_Staircase" ID="{321C1708-38D3-4439-BC1B-CBC21858FE63}"/>
+												<Bus Name="Indoor_Ventilations" ID="{FB1A193D-1AA3-45C0-8FF7-78443C6784FB}"/>
+												<Bus Name="Outdoor_Alley" ID="{0FB28668-FBC6-4E27-9C68-7D43981574D9}"/>
+												<Bus Name="wp_proximity" ID="{FF547588-6590-4DC5-93BE-AA1815C1F177}"/>
+												<Bus Name="Indoor_Corridor_Long" ID="{21A31959-7BAC-4593-B5AA-858E2AB475F8}"/>
+												<Bus Name="OutdoorLarge" ID="{CCDEF4F5-2C97-443C-9600-B1DBE4AF7999}"/>
+												<Bus Name="OutdoorSmall" ID="{46FB5C40-A07E-4D18-8895-E97C2F69D95B}"/>
+											</ChildrenList>
+										</Bus>
+										<Bus Name="Characters" ID="{94742F0A-F7D4-4C40-8ECD-761662026A8F}">
+											<ChildrenList>
+												<Bus Name="Char_NPC" ID="{3E793029-5326-47A3-8992-D39A61EF3E0C}">
 													<ChildrenList>
-														<Bus Name="Footsteps_NPC" ID="{29A2994A-1589-4E01-9CFB-CFD34BD5A7FE}">
-															<ObjectLists/>
-														</Bus>
+														<Bus Name="Crowd_Walla_NPC" ID="{2938D698-6C2C-4774-822B-04C056186309}"/>
+														<Bus Name="Footsteps_NPC" ID="{3BACADB8-8664-4AD0-A4CB-FD32D2D65292}"/>
 													</ChildrenList>
-												</Folder>
+												</Bus>
+												<Bus Name="Char_PLR" ID="{9BFE2B82-0DF6-426D-A9ED-0A0194C431ED}">
+													<ChildrenList>
+														<Bus Name="Foley_PLR" ID="{BDC19179-C71B-4997-B993-64C01B4785EC}"/>
+														<Bus Name="Footsteps_PLR" ID="{0F2ACB18-FCC5-45D7-B7A1-2F0320010AA5}"/>
+													</ChildrenList>
+												</Bus>
 											</ChildrenList>
-										</Folder>
-										<Bus Name="Props" ID="{D545C04A-F46E-4501-85CA-8C8EA379E786}">
-											<ObjectLists/>
-										</Bus>
-										<Bus Name="Low_LevelSFX" ID="{69E68F2C-D672-4355-9C70-2AAE6CB4953E}">
-											<ObjectLists/>
 										</Bus>
 									</ChildrenList>
-								</Folder>
-								<Bus Name="Music" ID="{9A4B5254-C741-456B-BA93-5A0232D1FCAF}">
-									<ObjectLists/>
 								</Bus>
-								<Bus Name="VO" ID="{0D131C13-EDC0-4542-866A-4892C4D3F99F}">
+								<Bus Name="In_World_Music" ID="{BBACFCD6-C267-428B-BAD3-B20AF8861196}"/>
+								<Bus Name="In_World_Music_Stores" ID="{9A159461-7DC4-45CE-8632-0575F97718F0}"/>
+								<Bus Name="Menu" ID="{530279D0-CC4C-4DA9-8AF2-523409B0AC9D}">
 									<ChildrenList>
-										<AuxBus Name="VO_Outdoor_Delay" ID="{DEBC4013-39D5-4C72-8950-C4A7572CBE13}">
-											<ObjectLists/>
-										</AuxBus>
-										<Bus Name="VO_Player" ID="{119C4466-C0F8-43B6-9254-DCDC2800B0F0}">
+										<Bus Name="Generic" ID="{38CD2B9E-977D-47BF-95DB-272567ED3A43}"/>
+										<Bus Name="Lobby" ID="{4701B9D2-6626-42AB-8022-99EFA925B175}"/>
+										<Bus Name="Reward_Screen" ID="{D7F37E3E-5470-4204-A6CE-A0B7BFEDFD74}"/>
+										<Bus Name="UI_AMB" ID="{A60DEF35-B8FE-4ACC-A9C9-AA998F94B8FC}"/>
+										<Bus Name="UI_Reverb" ID="{C4829BED-9D40-45FD-9D46-BF8947343FDA}"/>
+									</ChildrenList>
+								</Bus>
+								<Bus Name="Environment" ID="{FD4F202D-B703-4E26-80A3-7B39ABB610C5}">
+									<ChildrenList>
+										<Bus Name="Emitters" ID="{817D0C36-9B63-484D-B6D1-4F0E7DC8BD06}"/>
+										<Bus Name="Alarms" ID="{13F7D4EE-9A4B-4B81-9237-6C66FCBEFCEA}"/>
+										<Bus Name="Ambiences" ID="{D5C58DF8-B30C-46B0-86AB-4A9862C13759}">
 											<ChildrenList>
-												<Bus Name="Player_Level" ID="{53D30223-F4A7-42AA-B1AD-7487F917B123}">
-													<ObjectLists/>
-												</Bus>
-												<Bus Name="Player_System" ID="{31F7CDB9-BE75-470D-A855-25824835F599}">
-													<ObjectLists/>
-												</Bus>
+												<Bus Name="Ambisonics" ID="{0B0E0632-6A55-471E-9E58-03385BD6B459}"/>
 											</ChildrenList>
-											<ObjectLists/>
-										</Bus>
-										<Bus Name="VO_NPC" ID="{71AA3400-FBE4-43C5-87B5-83A85478A7CC}">
-											<ChildrenList>
-												<Bus Name="NPC_Level" ID="{B3960C32-621A-40BD-A7A8-BFF8ADC7192C}">
-													<ObjectLists/>
-												</Bus>
-												<Bus Name="NPC_System" ID="{5F5899D2-19BA-43D3-BC14-382E4C8D88FD}">
-													<ObjectLists/>
-												</Bus>
-											</ChildrenList>
-											<ObjectLists/>
 										</Bus>
 									</ChildrenList>
-									<ObjectLists/>
 								</Bus>
+								<Bus Name="Low_LevelSFX" ID="{0D8C7637-109C-4CA5-87AC-D97C226286D7}"/>
+								<Bus Name="Props" ID="{A5482ED5-647D-4B38-9AA6-6AAFCA41ED86}"/>
+								<Bus Name="SFX_States" ID="{5BBD9648-D29A-439E-9C3F-273E98174F79}"/>
+								<Bus Name="Vehicles" ID="{63651AC4-08FB-4F14-84F4-46C9955E2673}"/>
+								<Bus Name="Weapons" ID="{C5525FE0-3442-4194-B8C0-2699B663D4A6}">
+									<ChildrenList>
+										<Bus Name="Bullets" ID="{EBABEDF6-E040-4EFF-A067-22F9CCC21E67}"/>
+										<Bus Name="Explosives" ID="{141B89FE-9756-4C82-AD32-E47C333AD3CD}"/>
+										<Bus Name="Explosives_Reflections" ID="{340337DC-A2C2-4FBC-AF1C-2E43984E19B4}"/>
+										<Bus Name="Melee" ID="{2CB750EF-F206-44F5-B9F0-5AB2FBE5EB18}"/>
+										<Bus Name="Misc" ID="{85F091CD-46E1-49FD-8BFA-4ECE0D4D9B83}"/>
+										<Bus Name="Pewpew" ID="{FD60C0F0-A59D-49C2-9640-99A2BD89FB44}"/>
+										<Bus Name="Pewpew_Ducking" ID="{493FEF5D-7F36-4318-A796-5894A9475FFE}"/>
+										<Bus Name="Reflections" ID="{F1F49D2F-D423-4F12-BE29-8DB8B14C6047}">
+											<ChildrenList>
+												<Bus Name="Reflections_3p_Duck" ID="{2A0932DE-1527-4136-856E-56DCC83A637F}"/>
+												<Bus Name="Reflections_Duck_0db" ID="{BF00DE40-9AF9-4E78-B1EC-787D336062AF}"/>
+												<Bus Name="Reflections_Duck_12db" ID="{8BD0F03B-11F0-454F-998B-4811D10F31C4}"/>
+												<Bus Name="Reflections_Duck_3db" ID="{62CD3B13-ED8A-44A4-94E2-1A37373F166B}"/>
+												<Bus Name="Reflections_Duck_6db" ID="{91674A0E-BE3D-46B8-88D9-F558202EC953}"/>
+												<Bus Name="Reflections_Duck_9db" ID="{51AC9EE5-7775-4DDD-B56E-E39365703B23}"/>
+											</ChildrenList>
+										</Bus>
+										<Bus Name="Throwables" ID="{7C1B12FC-B6E1-4B85-935E-51E55EB22218}"/>
+										<Bus Name="Weapon_Foley" ID="{BE28A65D-3227-4AA9-8BD9-3FC493D0078B}"/>
+									</ChildrenList>
+								</Bus>
+								<Bus Name="UI" ID="{1967CFF6-4F73-4514-B516-5938D2670DF1}"/>
 							</ChildrenList>
-						</Folder>
+						</Bus>
+						<Bus Name="Special" ID="{2D0E25BE-1DC6-4C90-BA87-7CDA18FE73E3}">
+							<ChildrenList>
+								<Bus Name="Concussion_Effect" ID="{D1EA0E1C-6D41-42D9-B728-85FEA6A44E4F}"/>
+								<Bus Name="Damage_Effect" ID="{38B2347C-D68A-4E79-9760-B60BEEAB3921}"/>
+								<Bus Name="Flashed_Effect" ID="{E3CA1607-92EF-4352-911A-545BABCE0C79}"/>
+								<Bus Name="Level_Edge" ID="{76E43167-2D79-4F48-BBE6-C3F4A0987BAE}"/>
+							</ChildrenList>
+						</Bus>
 					</ChildrenList>
-					<ObjectLists/>
-				</Bus>
-				<Bus Name="Motion Factory Bus" ID="{2AF9B9C6-6EF1-46E9-B5F2-E30C9E602C74}">
-					<ReferenceList>
-						<Reference Name="AudioDevice">
-							<ObjectRef Name="System" ID="{1B27529D-4613-47D2-836F-90FB5FA42828}" WorkUnitID="{644CA516-3284-4F88-B73C-A092B04A48C4}"/>
-						</Reference>
-					</ReferenceList>
-					<ObjectLists/>
 				</Bus>
 			</ChildrenList>
 		</WorkUnit>

@@ -1,14 +1,117 @@
 <?xml version="1.0" encoding="utf-8"?>
-<WwiseDocument Type="WorkUnit" ID="{4430E980-6497-453B-9D19-6ED04B14B32F}" SchemaVersion="103">
+<WwiseDocument Type="WorkUnit" ID="{528763DA-6EA4-407F-86E4-DBA210858616}" SchemaVersion="119">
 	<States>
-		<WorkUnit Name="Default Work Unit" ID="{4430E980-6497-453B-9D19-6ED04B14B32F}" PersistMode="Standalone">
+		<WorkUnit Name="Default Work Unit" ID="{528763DA-6EA4-407F-86E4-DBA210858616}" PersistMode="Standalone">
 			<ChildrenList>
-				<StateGroup Name="system_state" ID="{265E256D-C841-46DE-89BB-32F259EB5F03}">
+				<Folder Name="physics_impact" ID="{C41CD549-FE9E-476B-8D7C-C2E3ED546C86}" ShortID="525764917">
 					<ChildrenList>
-						<State Name="None" ID="{EA101829-0A21-49B3-B60D-5F2F9426E6EE}"/>
-						<State Name="whisper" ID="{2E46D530-4E97-449B-A256-4B7151053BE7}"/>
-						<State Name="control" ID="{914C7966-3803-4BFB-B406-753B2B6314B2}"/>
-						<State Name="assault" ID="{DB29045D-F555-4987-872E-5EC2A2E9C345}"/>
+						<StateGroup Name="physics_object_impact" ID="{ABEBF78A-066B-4EBC-B91C-3CDB49FB829E}">
+							<ChildrenList>
+								<State Name="None" ID="{DF17E5FE-2390-429C-A422-504D0FD4F466}"/>
+								<State Name="concrete" ID="{9FC8C9CB-1391-40BF-BAFA-27A61BDC749F}"/>
+								<State Name="flesh" ID="{A81BE806-6AE9-4DC6-BC8B-FD043F1A11F6}"/>
+								<State Name="glass" ID="{313481A3-F1C1-4951-A738-423450BEC1A1}"/>
+								<State Name="marble" ID="{AD843780-78BC-48EF-AB67-7AF1F661E072}"/>
+								<State Name="metal" ID="{B1838DDB-4C2D-45D4-86D2-22466C746241}"/>
+								<State Name="plastic" ID="{FE50EE7D-2F4A-4F54-A749-67C65318EA48}"/>
+								<State Name="wood" ID="{F85AFF41-66C0-4DA7-A817-03FDEDF25F3D}"/>
+							</ChildrenList>
+						</StateGroup>
+						<StateGroup Name="physics_surface_impact" ID="{821F5629-D802-44E4-9AF3-6C81CE7053A4}">
+							<ChildrenList>
+								<State Name="None" ID="{2F83C300-B686-4A40-A433-3141F0B146B4}"/>
+								<State Name="concrete" ID="{39A57EA5-71E9-4AEA-A20A-F521E2D4D765}"/>
+								<State Name="flesh" ID="{3D37AB18-3EC7-4DEA-9883-02803440850E}"/>
+								<State Name="glass" ID="{DE10CE7C-D89B-4931-8475-25C5BA710594}"/>
+								<State Name="marble" ID="{06C13293-140C-4C3F-8BDA-B4EBCB1D45E1}"/>
+								<State Name="metal" ID="{53E9E8FF-A702-4EEF-A6CB-1A7429479CC7}"/>
+								<State Name="wood" ID="{9B1A69A6-DA91-40D2-B50F-B160D9946775}"/>
+							</ChildrenList>
+						</StateGroup>
+					</ChildrenList>
+				</Folder>
+				<StateGroup Name="Game_State" ID="{19E326F3-6780-4DA1-B7BF-86F89E5FD102}">
+					<ChildrenList>
+						<State Name="None" ID="{4F880571-EC5D-4CD0-A348-180535D5CFF8}"/>
+						<State Name="Unfocused" ID="{AC5A2752-1243-4E2A-A454-F9F1C0346320}"/>
+					</ChildrenList>
+				</StateGroup>
+				<StateGroup Name="Grenade_Status_effects" ID="{46C518D7-1843-4E42-8EB8-06CCAD278578}">
+					<ChildrenList>
+						<State Name="None" ID="{F44CFACD-57D1-4F93-9AE9-1C82796DD946}"/>
+						<State Name="Concussed" ID="{2414459A-4CC8-47AB-B33A-C3B3A4500D20}"/>
+						<State Name="Flashed" ID="{C9C70364-3640-47A0-9935-F5B297085BA7}"/>
+					</ChildrenList>
+				</StateGroup>
+				<StateGroup Name="Ai_state" ID="{4B405378-D7F8-4A1B-9578-4C52DDB4D92D}">
+					<ChildrenList>
+						<State Name="None" ID="{28B5C949-FE46-4658-BC8E-FD1904E033B9}"/>
+						<State Name="broken" ID="{8AD737C0-AD44-4A24-86F9-FFA94B5CCDA1}"/>
+						<State Name="glitchy" ID="{27E14181-B4FA-4D4E-858B-CB7B136074D2}"/>
+						<State Name="neutral" ID="{5C227B3D-68DA-47EC-A265-6F953CE48470}"/>
+					</ChildrenList>
+				</StateGroup>
+				<StateGroup Name="bag_foley" ID="{7183BDBC-D9E7-4D9C-9640-355DDD6291C1}">
+					<ChildrenList>
+						<State Name="None" ID="{60CB64C7-7C71-4359-A5EF-09DE10176D4B}"/>
+						<State Name="body" ID="{85CC3316-31FD-4038-B7A6-D4CBC8CB29F7}"/>
+						<State Name="money" ID="{D94EBE30-8DA7-4B70-926C-80A8DFC8A4AD}"/>
+						<State Name="tool" ID="{71071F26-F975-44C0-8615-1BCCD055977E}"/>
+					</ChildrenList>
+				</StateGroup>
+				<StateGroup Name="equipment_foley" ID="{781FE7DC-411B-4D4A-8801-A4C5F19EAEAB}">
+					<ChildrenList>
+						<State Name="None" ID="{AD5B399E-DDF2-41AD-A75B-5FF3D447ED17}"/>
+						<State Name="grenade" ID="{1C6EA6D2-0CDC-404F-B633-ADF6E409EFA4}"/>
+						<State Name="pistol" ID="{173CA18F-CC42-446A-9003-345247C6F9DE}"/>
+						<State Name="rifle" ID="{B08A885A-62AA-469C-8F6E-38E6E7A8BC82}"/>
+						<State Name="shotgun" ID="{58425A2A-F202-42D2-ACD2-85D39C6B675E}"/>
+						<State Name="sniper" ID="{3707667F-5C50-468D-BEF7-53F5305FF2FA}"/>
+					</ChildrenList>
+				</StateGroup>
+				<StateGroup Name="system_state" ID="{A08CF929-9D04-4D63-892C-B280CD063EE6}">
+					<ChildrenList>
+						<State Name="None" ID="{25C97BFC-07DE-4D2D-A2C5-374C4DE7B1CD}"/>
+						<State Name="control" ID="{93F2226D-9706-4DB5-B2AA-3A9C83FB0E05}"/>
+						<State Name="whisper" ID="{C79A387D-2F82-49A9-8B36-92B16CB80915}"/>
+						<State Name="assault" ID="{3D6BEB77-E79E-4F73-A00F-B6C5A68AC8D9}"/>
+					</ChildrenList>
+				</StateGroup>
+				<StateGroup Name="Eye_Scan" ID="{F8B2EE8D-61F9-4980-9619-A09446763F06}">
+					<ChildrenList>
+						<State Name="None" ID="{21671566-C5A5-45BC-B01D-E8A194972764}"/>
+						<State Name="In_Progress" ID="{A65ECE01-DC25-4CEF-950A-2B52DE2458B8}"/>
+						<State Name="Not_In_Progress" ID="{EBCD4493-BBA2-40E1-B09C-7B113E04071C}"/>
+					</ChildrenList>
+				</StateGroup>
+				<StateGroup Name="echo_flag" ID="{54041B05-883F-41C4-A8B1-F54278D7D7DC}">
+					<ChildrenList>
+						<State Name="None" ID="{3C39216C-9A2A-4316-8044-89AD6BBCFA67}"/>
+						<State Name="alley" ID="{87A85F16-C365-49CC-8BA3-3A4087550AFB}"/>
+						<State Name="generic" ID="{688E6FE7-A73E-4399-81C9-B2F9DD15269A}"/>
+						<State Name="hard_surface" ID="{6253B322-F163-406A-A8A2-54C15BF30B8D}"/>
+						<State Name="indoor" ID="{04218134-2FF7-42ED-B00B-8425BE03E9A3}"/>
+					</ChildrenList>
+				</StateGroup>
+				<StateGroup Name="acoustic_flag" ID="{3607428D-BD99-49D3-AAB6-F5033D56154C}">
+					<ChildrenList>
+						<State Name="None" ID="{C4BB2417-47F1-4AB7-BBEB-22E8D24626FA}"/>
+						<State Name="indoor_large" ID="{74D6428B-95B0-4CDF-A232-A37B80BC8FE3}"/>
+						<State Name="indoor_small" ID="{4E2C0C66-B748-4807-9F6C-C6B861BC6548}"/>
+						<State Name="outdoor_hard_surface" ID="{B16C5FDE-5164-4764-8DFA-C188EE0AE5A6}"/>
+						<State Name="outdoor_small" ID="{F3871C92-CF04-44E7-B10D-17205E55D8ED}"/>
+						<State Name="outdoor_street" ID="{ABA959F7-F573-4D2C-B505-AA752A0E385E}"/>
+					</ChildrenList>
+				</StateGroup>
+				<StateGroup Name="Level_State" ID="{269FE979-485A-4A94-B49D-674C8327C7D1}">
+					<ChildrenList>
+						<State Name="None" ID="{C3141659-4AF4-4641-BB26-E75529EDF71B}"/>
+						<State Name="Level_Anticipation" ID="{B6CB1A04-DD90-43D6-992C-52263618F9A8}"/>
+						<State Name="Level_Casing" ID="{62807CFD-3D51-4B46-A78F-A14A86C9D38F}"/>
+						<State Name="Level_Control" ID="{F761180B-C276-4EAA-BE55-D92F6000C70B}"/>
+						<State Name="Level_First_Response" ID="{BD4C45C7-D356-4801-8E74-4431D643B0A7}"/>
+						<State Name="Level_Searching" ID="{1A7AC5D3-8C27-4029-9823-DB9D3A10C559}"/>
+						<State Name="Level_Loud" ID="{91EB825E-E8A9-45CF-9A5B-8C89FCCCD782}"/>
 					</ChildrenList>
 				</StateGroup>
 			</ChildrenList>

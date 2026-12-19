@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<WwiseDocument Type="WorkUnit" ID="{BD046314-091B-4CEA-AF1B-6403C90B0BD0}" SchemaVersion="103">
+<WwiseDocument Type="WorkUnit" ID="{D13D71C7-47B9-42BC-9B5A-659ECBFDB2EE}" SchemaVersion="119">
 	<SoundcasterSessions>
-		<WorkUnit Name="Default Work Unit" ID="{BD046314-091B-4CEA-AF1B-6403C90B0BD0}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{D13D71C7-47B9-42BC-9B5A-659ECBFDB2EE}" PersistMode="Standalone"/>
 	</SoundcasterSessions>
 </WwiseDocument>
